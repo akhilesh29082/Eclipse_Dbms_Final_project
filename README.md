@@ -29,35 +29,34 @@ It simplifies hostel administration with a clean UI and structured backend logic
 ---
 
 ## 📂 Project Structure
-
-Hostel1/
-│
-├── src/main/java/
-│ ├── AddStudentServlet.java
-│ ├── AddRoomServlet.java
-│ ├── AllocateRoomServlet.java
-│ ├── PaymentServlet.java
-│ ├── ComplaintServlet.java
-│ ├── DownloadReceiptServlet.java
-│ ├── DBConnection.java
-│ └── ...
-│
-├── src/main/webapp/
-│ ├── dashboard.jsp
-│ ├── index.jsp
-│ ├── navbar.jsp
-│ ├── addStudent.jsp
-│ ├── addRoom.jsp
-│ ├── payment.jsp
-│ ├── paymentDetails.jsp
-│ ├── complaint.jsp
-│ ├── viewStudents.jsp
-│ ├── viewRooms.jsp
-│ ├── viewAllocations.jsp
-│ ├── viewComplaints.jsp
-│ ├── style.css
-│ └── WEB-INF/
-
+                                                                                                                                          
+Hostel1/                                                                                                                                          
+│                                                                                                                                          
+├── src/main/java/                                                                                                                                          
+│ ├── AddStudentServlet.java                                                                                                                                       
+│ ├── AddRoomServlet.java                                                                                                                                          
+│ ├── AllocateRoomServlet.java                                                                                                                                     
+│ ├── PaymentServlet.java                                                                                                                                          
+│ ├── ComplaintServlet.java                                                                                                                                        
+│ ├── DownloadReceiptServlet.java                                                                                                                                  
+│ ├── DBConnection.java                                                                                                                                          
+│ └── ...                                                                                                                                          
+│                                                                                                                                          
+├── src/main/webapp/                                                                                                                                          
+│ ├── dashboard.jsp                                                                                                                                          
+│ ├── index.jsp                                                                                                                                          
+│ ├── navbar.jsp                                                                                                                                          
+│ ├── addStudent.jsp                                                                                                                                          
+│ ├── addRoom.jsp                                                                                                                                          
+│ ├── payment.jsp                                                                                                                                          
+│ ├── paymentDetails.jsp                                                                                                                                          
+│ ├── complaint.jsp                                                                                                                                          
+│ ├── viewStudents.jsp                                                                                                                                          
+│ ├── viewRooms.jsp                                                                                                                                          
+│ ├── viewAllocations.jsp                                                                                                                                          
+│ ├── viewComplaints.jsp                                                                                                                                           
+│ ├── style.css                                                                                                                                                
+│ └── WEB-INF/                                                                                                                                                
 
 ---
 
