@@ -1,97 +1,139 @@
 # 🏨 Hostel Management System
 
-A web-based **Hostel Management System** developed using **Java (JSP & Servlets), Oracle Database, HTML, CSS** and deployed on **Apache Tomcat**.
+A full-stack web application developed using **Java (JSP & Servlets)** and **Oracle Database** to manage hostel operations efficiently.
 
-This project helps manage hostel operations efficiently through a clean and user-friendly dashboard.
+---
+
+## 📌 Project Overview
+
+This system provides a centralized dashboard to manage:
+- Students
+- Rooms
+- Room Allocations
+- Fee Payments
+- Complaints
+
+It simplifies hostel administration with a clean UI and structured backend logic.
+
+---
+
+## 🛠 Tech Stack
+
+- **Frontend:** JSP, HTML, CSS
+- **Backend:** Java Servlets
+- **Database:** Oracle DB
+- **Server:** Apache Tomcat 11
+- **Connectivity:** JDBC
+- **PDF:** iText Library
+
+---
+
+## 📂 Project Structure
+
+Hostel1/
+│
+├── src/main/java/
+│ ├── AddStudentServlet.java
+│ ├── AddRoomServlet.java
+│ ├── AllocateRoomServlet.java
+│ ├── PaymentServlet.java
+│ ├── ComplaintServlet.java
+│ ├── DownloadReceiptServlet.java
+│ ├── DBConnection.java
+│ └── ...
+│
+├── src/main/webapp/
+│ ├── dashboard.jsp
+│ ├── index.jsp
+│ ├── navbar.jsp
+│ ├── addStudent.jsp
+│ ├── addRoom.jsp
+│ ├── payment.jsp
+│ ├── paymentDetails.jsp
+│ ├── complaint.jsp
+│ ├── viewStudents.jsp
+│ ├── viewRooms.jsp
+│ ├── viewAllocations.jsp
+│ ├── viewComplaints.jsp
+│ ├── style.css
+│ └── WEB-INF/
+
 
 ---
 
 ## 🚀 Features
 
-- 👨‍🎓 Student Management (Add, View, Update)
-- 🛏 Room Management (Add, View, Availability)
-- 🔄 Room Allocation System
-- 💰 Fee Payment & Due Tracking
-- 📄 PDF Receipt Generation
-- ⚠ Complaint Management System
-- 📊 Dashboard with Quick Access Modules
+### 👨‍🎓 Student Module
+- Add new students
+- View student details
+- Search students
 
----
+### 🛏 Room Module
+- Add rooms
+- View room availability
+- Edit/Delete rooms
 
-## 🛠 Technologies Used
+### 🔄 Allocation Module
+- Allocate room to students
+- View active allocations
+- Vacate rooms
 
-- **Frontend:** HTML, CSS
-- **Backend:** Java (JSP, Servlets)
-- **Database:** Oracle DB
-- **Server:** Apache Tomcat
-- **Libraries:** JDBC, iText (for PDF)
+### 💰 Payment Module
+- Add fee payment
+- Track due amount
+- View payment details
+- Download txt receipt
 
----
-
-## 📂 Project Modules
-
-- Student Module
-- Hostel Module
-- Room Module
-- Allocation Module
-- Payment Module
-- Complaint Module
-- Reports/Dashboard
+### ⚠ Complaint Module
+- Add complaints
+- View complaints
+- Update complaint status
 
 ---
 
 ## ⚙️ Setup Instructions
 
-1. Install **Java (JDK 17+)**
-2. Install **Apache Tomcat**
-3. Install **Oracle Database (XE)**
-4. Import project into **Eclipse IDE**
-5. Configure database connection in:
-6. Add required libraries:
-- `ojdbc.jar`
-- `itextpdf.jar`
-7. Run project on Tomcat Server
+1. Install:
+   - Java JDK 17+
+   - Apache Tomcat 11
+   - Oracle XE
+
+2. Import project into Eclipse
+
+3. Add required JAR files:
+   - `ojdbc.jar`
+     
+4. Configure database in:
+DBConnection.java
+
+
+5. Run project on Tomcat:
+http://localhost:8081/Hostel1/
+
 
 ---
 
-## 📸 Screenshots
+## ❗ Common Issues
 
-> Add your project screenshots here  
-> (Dashboard, Payment Page, Student Table, etc.)
+### 🔴 ORA-00001 Error
+Duplicate primary key → Use unique Student ID
 
----
+### 🔴 404 Error
+Check:
+- Servlet URL mapping
+- File name spelling
 
-## ❗ Common Errors
-
-- **ORA-00001 (Unique Constraint Error):**  
-Occurs when duplicate primary key is inserted
-
-- **HTTP 404 Error:**  
-Check servlet mapping (`@WebServlet`) or URL
-
-- **PDF Download Issue:**  
-Ensure correct `Content-Type: application/pdf`
-
----
-
-## 🔮 Future Enhancements
-
-- 🔐 Login & Authentication System
-- 📱 Mobile App Integration
-- 💳 Online Payment Gateway
-- 📧 Email Notifications
-- 📊 Advanced Reports & Analytics
-
----
-
-## 👨‍💻 Author
-
-**Vedanshu Shirode**
-
----
-
-## 📄 License
-
-This project is for academic purposes.
-
-
+### 🔴 PDF Not Downloading
+Ensure:
+```java
+response.setContentType("application/pdf");
+🔮 Future Scope
+Login Authentication
+Admin Dashboard Analytics
+Online Payment Integration
+Email Notifications
+Mobile App Version
+👨‍💻 Author
+Akhilesh Kombe
+📄 License
+This project is created for academic purposes.
